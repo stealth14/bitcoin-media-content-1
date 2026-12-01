@@ -1,0 +1,36 @@
+# SRI Resolution No. NAC-DGERCGC26-00000038
+
+- **Project code** — sv-001
+- **Format** — vertical 9:16, 1080 × 1920, 60 fps
+- **Status** — three-second Hello world starter
+- **Technical language** — English
+- **Content language** — Spanish for production. Voice settings are pending.
+
+The starter fades in “Hello world” and the video title. Use the [video brief template](guide-template.md) when drafting production scenes.
+
+## THE HOOK
+
+- **Narration duration:** Pending synthesis for this text
+- **Voiceover:** ¿Tienes bitcoin en Binance? Desde el 4 de noviembre, Ecuador amplió el reglamento. Si compraste bitcoin y lo dejaste en Binance, ¿podría el SRI saber cuánto tienes? ¿Tendrías que hacer algún trámite?
+- **Main text:**
+
+
+## THE PROBLEM
+
+- **Narration duration:** Pending synthesis for this text
+- **Voiceover:** Si solo compraste bitcoin en Binance y aún lo tienes, esta resolución no te pide ningún trámite nuevo. Pero conviene entender qué cambió, porque no es poca cosa.
+
+Antes, el SRI podía pedir tu información, sí, pero solo cuando tenía una razón puntual: un requerimiento de otro organismo de gobierno, una investigación en curso, a través de un proceso lento y costoso. Con miles de usuarios cripto, auditar a todos es imposible; esto implicaba que el SRI auditara a unos pocos y el resto continuara invisible.
+
+La resolución actual lo cambia todo por completo. Ahora los criptoactivos están en el mismo régimen de reporte automático que ya existía para las cuentas bancarias. Ya investigan para encontrar: ahora tienen la información y la comparan contra lo que has declarado. Las plataformas como Binance y los intermediarios cripto quedan obligados a identificar a sus usuarios con residencia fiscal en Ecuador y a reportar al SRI: identidad, RUC o cédula, residencia fiscal, número de cuenta, tipo de activo, saldo de cierre de año e ingresos brutos por categoría.
+
+Ya no es solo "el SRI puede pedir información en un control tributario". Ahora hay un canal automático y anual con la información de todos.
+
+Ese es el cambio real: antes el SRI podía solicitar información de tus movimientos si tenía motivos previos para investigarte; ahora se entera automáticamente sin averiguar.
+
+La resolución no tiene efecto retroactivo. Tu actividad de 2024 y 2025 no llega al SRI por esta nueva vía. 
+
+## THE SOLUTION
+
+- **Narration duration:** Pending synthesis for this text
+- **Voiceover:** ¿Y si guardas tu bitcoin en una billetera fría y tú controlas las claves? 

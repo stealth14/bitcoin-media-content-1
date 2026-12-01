@@ -1,0 +1,48 @@
+# Dependencies and toolchains
+node_modules/
+.audio-tools/
+__pycache__/
+*.py[cod]
+
+# Build, render and cache output
+out/
+dist/
+build/
+.cache/
+
+# Logs
+*.log
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Keep source and timing metadata in Git; exclude media and reference books.
+
+guidelines/readings/
+public/sfx/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
+*.gif
+*.pdf
+*.mp4
+*.mov
+*.webm
+*.mkv
+
+
+# Additional local tooling
+.remotion/
+*.tsbuildinfo
