@@ -1,0 +1,4 @@
+{
+  "localRoot": "%LOCALAPPDATA%\\BitcoinMedia\\worktrees",
+  "projectFolderPattern": "^bitcoin-media-content-[0-9]+$"
+}
