@@ -18,16 +18,20 @@ Original illustrated stickers, punch-ins, headline cuts, and Spanish captions ac
 
 ## THE PROBLEM
 
-- **Narration duration:** 58.26 seconds, including the lead-in
+- **Narration duration:** 61.826583 seconds, including the lead-in
 - **Voiceover:** Conviene entender qué cambió con binance, porque no es poca cosa.
 
-Antes de la reforma, el SRI podía pedir tu información a través de un proceso lento y costoso. Esto implicaba que el SRI auditara a unos pocos Ecuatorianos y el resto continuara invisible.
+[pause: 800ms] Antes de la reforma, el SRI podía pedir tu información a través de un proceso lento y costoso.
+[pause: 800ms] Esto implicaba que el SRI auditara a unos pocos Ecuatorianos y el resto continuara invisible.
 
-La resolución actual cambia todo por completo. Ahora tus activos digitales son monitoreados de forma similar para las cuentas bancarias convensionales. Las plataformas como Binance están obligados a reportar toda la información de tu actividad en la plataforma.
+[pause: 800ms] La resolución actual cambia todo por completo.
+[pause: 800ms] Ahora tus activos digitales son monitoreados de forma similar para las cuentas bancarias convensionales.
+[pause: 800ms] Las plataformas como Binance están obligados a reportar toda la información de tu actividad en la plataforma.
 
-Ese es el cambio real: antes el SRI podía solicitar información de tus movimientos si tenía motivos previos para investigarte; ahora se entera automáticamente sin averiguar.
+[pause: 800ms] Ese es el cambio real: antes el SRI podía solicitar información de tus movimientos si tenía motivos previos para investigarte; ahora se entera automáticamente sin averiguar.
 
-La buena noticia es que esta resolución no tiene efecto retroactivo. Tu actividad antes del 2026 no llega al SRI por esta nueva vía. Sin embargo, es momento de tomar precauciones al momento de comprar y vender bitcoin en binance.
+[pause: 800ms] La buena noticia es que esta resolución no tiene efecto retroactivo.
+[pause: 800ms] Tu actividad antes del 2026 no llega al SRI por esta nueva vía. Sin embargo, es momento de tomar precauciones al momento de comprar y vender bitcoin en binance.
 
 ## THE SOLUTION
 

@@ -3,7 +3,7 @@
 Editorial draft for sv-001: SRI Resolution No. NAC-DGERCGC26-00000038.
 
 - Video name: bitcoin-media-content-1
-- Format: 1080 x 1920, 60 fps, approximately 1:09
+- Format: 1080 x 1920, 60 fps, approximately 1:13
 - Production content language: Spanish
 - Narration: Voice Studio draft; see guidelines/guide.md
 

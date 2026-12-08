@@ -10,6 +10,7 @@ foreach ($root in @((Split-Path $project -Parent), $env:OneDrive, $env:OneDriveC
 $media = Join-Path $RenderProject 'public/narration'
 New-Item -ItemType Directory -Path $media -Force | Out-Null
 $guide = Get-Content (Join-Path $project 'guidelines/guide.md') -Raw -Encoding utf8
+if ($guide -match '\[\s*pause\b') { throw 'Use scripts/generate_narration.py for scripted pauses.' }
 $sections = [regex]::Split($guide, '(?m)^## THE (?:HOOK|PROBLEM|SOLUTION)\s*$')
 $token = New-Object -ComObject SAPI.SpObjectToken
 $token.SetId('HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_ES-MX_SABINA_11.0')

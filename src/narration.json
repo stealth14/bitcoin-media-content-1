@@ -26,157 +26,162 @@
   },
   {
     "file": "sv-001-voicestudio-scene-2-audio-first.wav",
-    "duration": 58.26,
+    "duration": 61.82658333333333,
     "cuts": [
       0,
-      4.48,
-      10.26,
-      15.96,
-      25.76,
-      32.5,
-      43.64,
-      52.68
+      5.2081875,
+      11.457583333333334,
+      17.7608125,
+      28.2603125,
+      35.1879375,
+      46.5886875,
+      56.0380625
     ],
     "captions": [
       {
         "text": "Conviene entender qué cambió con binance,",
         "start": 0.5,
-        "end": 2.82
+        "end": 2.88
       },
       {
         "text": "porque no es poca cosa.",
-        "start": 2.82,
-        "end": 4.26
+        "start": 3.04,
+        "end": 4.38
       },
       {
         "text": "Antes de la reforma, el SRI",
-        "start": 4.48,
-        "end": 6.38
+        "start": 5.2082,
+        "end": 7.0882
       },
       {
         "text": "podía pedir tu información a través",
-        "start": 6.38,
-        "end": 8.44
+        "start": 7.0882,
+        "end": 9.0082
       },
       {
         "text": "de un proceso lento y costoso.",
-        "start": 8.44,
-        "end": 10.04
+        "start": 9.0082,
+        "end": 10.5682
       },
       {
         "text": "Esto implicaba que el SRI auditara",
-        "start": 10.26,
-        "end": 12.48
+        "start": 11.4576,
+        "end": 13.7976
       },
       {
         "text": "a unos pocos Ecuatorianos y el",
-        "start": 12.48,
-        "end": 14.28
+        "start": 13.7976,
+        "end": 15.5576
       },
       {
         "text": "resto continuara invisible.",
-        "start": 14.28,
-        "end": 15.54
+        "start": 15.5576,
+        "end": 16.6776
       },
       {
         "text": "La resolución actual cambia todo por",
-        "start": 15.96,
-        "end": 18.12
+        "start": 17.7608,
+        "end": 19.9608
       },
       {
-        "text": "completo. Ahora. Tus activos digitales son",
-        "start": 18.12,
-        "end": 21.44
+        "text": "completo.",
+        "start": 19.9608,
+        "end": 20.4595
       },
       {
-        "text": "monitoreados de forma similar para las",
-        "start": 21.44,
-        "end": 23.72
+        "text": "Ahora tus activos digitales son monitoreados",
+        "start": 21.2595,
+        "end": 23.9394
       },
       {
-        "text": "cuentas bancarias convensionales.",
-        "start": 23.72,
-        "end": 25.56
+        "text": "de forma similar para las cuentas",
+        "start": 23.9394,
+        "end": 25.9994
+      },
+      {
+        "text": "bancarias convensionales.",
+        "start": 25.9994,
+        "end": 27.4394
       },
       {
         "text": "Las plataformas como Binance están obligados",
-        "start": 25.76,
-        "end": 28.8
+        "start": 28.2603,
+        "end": 30.7403
       },
       {
         "text": "a reportar toda la información de",
-        "start": 28.8,
-        "end": 30.64
+        "start": 30.7403,
+        "end": 32.8603
       },
       {
         "text": "tu actividad en la plataforma.",
-        "start": 30.64,
-        "end": 32.18
+        "start": 32.8603,
+        "end": 34.1403
       },
       {
         "text": "Ese es el cambio real:",
-        "start": 32.5,
-        "end": 33.82
+        "start": 35.1879,
+        "end": 36.4079
       },
       {
         "text": "antes el SRI podía solicitar información",
-        "start": 34.28,
-        "end": 36.84
+        "start": 36.6879,
+        "end": 39.5279
       },
       {
         "text": "de tus movimientos si tenía motivos",
-        "start": 36.84,
-        "end": 39.14
+        "start": 39.5279,
+        "end": 41.6079
       },
       {
         "text": "previos para investigarte; ahora se entera",
-        "start": 39.14,
-        "end": 41.74
+        "start": 41.6079,
+        "end": 44.1079
       },
       {
         "text": "automáticamente sin averiguar.",
-        "start": 41.74,
-        "end": 43.44
+        "start": 44.1079,
+        "end": 45.7679
       },
       {
         "text": "La buena noticia es que esta",
-        "start": 43.64,
-        "end": 45.58
+        "start": 46.5887,
+        "end": 48.1687
       },
       {
         "text": "resolución no tiene efecto retroactivo.",
-        "start": 45.58,
-        "end": 47.7
+        "start": 48.1687,
+        "end": 50.7487
       },
       {
         "text": "Tu actividad antes del 2026 no",
-        "start": 47.7,
-        "end": 50.3
+        "start": 51.5781,
+        "end": 53.9181
       },
       {
         "text": "llega al SRI por esta nueva",
-        "start": 50.3,
-        "end": 52.12
+        "start": 53.9181,
+        "end": 55.5381
       },
       {
         "text": "vía.",
-        "start": 52.12,
-        "end": 52.59
+        "start": 55.5381,
+        "end": 55.9681
       },
       {
         "text": "Sin embargo, es momento de tomar",
-        "start": 52.68,
-        "end": 54.7
+        "start": 56.0381,
+        "end": 58.1781
       },
       {
         "text": "precauciones al momento de comprar y",
-        "start": 54.7,
-        "end": 56.76
+        "start": 58.1781,
+        "end": 60.2781
       },
       {
         "text": "vender bitcoin en binance.",
-        "start": 56.76,
-        "end": 58.1
+        "start": 60.2781,
+        "end": 61.6781
       }
     ]
   },
