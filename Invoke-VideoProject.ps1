@@ -52,6 +52,23 @@ if (Test-Path -LiteralPath $manifestPath) {
 }
 ConvertTo-Json -InputObject @($copied) | Set-Content -LiteralPath $manifestPath -Encoding utf8
 Write-Host "Staged $($copied.Count) source files into $destination"
+# Copy referenced WAVs when present in the source preview. Local-only WAVs
+# stay outside the source manifest and survive subsequent syncs.
+$narrationMetadata = Join-Path $source 'src/narration.json'
+if (Test-Path -LiteralPath $narrationMetadata -PathType Leaf) {
+    $scenes = Get-Content -LiteralPath $narrationMetadata -Raw -Encoding utf8 | ConvertFrom-Json
+    foreach ($file in @($scenes.file) + 'sv-001-audio-first.wav') {
+        if ($file -notmatch '^[\w-]+\.wav$') { continue }
+        $asset = "public/narration/$file"
+        $from = Join-Path $source $asset
+        if (-not (Test-Path -LiteralPath $from -PathType Leaf)) { continue }
+        $to = Resolve-LocalFile $asset
+        New-Item -ItemType Directory -Path (Split-Path $to -Parent) -Force | Out-Null
+        if (-not (Test-Path -LiteralPath $to) -or (Get-FileHash -LiteralPath $from).Hash -ne (Get-FileHash -LiteralPath $to).Hash) {
+            Copy-Item -LiteralPath $from -Destination $to -Force
+        }
+    }
+}
 if ($Action -eq 'Sync') { return }
 Push-Location $destination
 try {

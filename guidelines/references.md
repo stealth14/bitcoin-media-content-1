@@ -2,7 +2,17 @@
 
 Source review is pending for production. For each narrated scene, use the same heading as the video guide and record the approved base text, source, original quotation and locator, relationship to narration, and verification status.
 
+## THE HOOK
+
+The voiceover is preserved in [the guide](guide.md#the-hook). The [official gazette](https://www.registroficial.gob.ec/cuarto-suplemento-no-402/) confirms publication on November 4, 2026. The opening asks about Binance and personal filing obligations. Publication alone does not establish that a specific account is reportable.
+
+## THE PROBLEM
+
+The voiceover is preserved in [the guide](guide.md#the-problem). In [the published resolution](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZTAzZGJjYmUtZDBjYi00NmMwLWIzOTEtNGMzMGVkMmM4NjdiLnBkZiJ9#page=1), Article 2.1.14 defines a reportable crypto-asset service provider. Article 5.1 describes the information required for reportable accounts, and Article 7 describes due diligence. These provisions do not by themselves verify the script's claims about all Ecuador-resident Binance customers or every balance on the platform. Confirm the applicable entities, jurisdictions, historical periods, personal filing obligations, and earlier audit practices before publication.
+
 ## THE SOLUTION
+
+The draft uses the opening question from [the current guide](guide.md#the-solution). The longer base text below is retained as an editorial reference.
 
 **Approved base text**
 

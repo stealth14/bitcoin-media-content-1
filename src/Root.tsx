@@ -1,13 +1,13 @@
 import {Composition} from 'remotion';
-import {Starter} from './Starter';
+import {Explainer, durationInFrames} from './Explainer';
 
 export const Root = () => (
   <Composition
     id="Starter"
-    component={Starter}
+    component={Explainer}
     width={1080}
     height={1920}
     fps={60}
-    durationInFrames={180}
+    durationInFrames={durationInFrames}
   />
 );
