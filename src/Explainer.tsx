@@ -6,23 +6,26 @@ const fps = 60;
 const durations = narration.map(({duration}) => Math.ceil(duration * fps));
 export const durationInFrames = durations.reduce((sum, duration) => sum + duration, 0);
 type Beat = [string, string, Kind, Kind?];
-const scenes: Beat[][][] = [
-  [[['¿Bitcoin en Binance?', 'ECUADOR  /  04 NOV 2026', 'coin', 'paper'],
-    ['¿Qué puede ver el SRI?', 'SALDO · TRÁMITES', 'scan', 'coin']]],
+const visualBeats: Beat[][] = [
   [
-    [['¿Un trámite nuevo?', 'CONSERVAR BITCOIN', 'paper', 'coin']],
-    [['Antes: por requerimiento', 'SOLICITUD PUNTUAL', 'scan', 'paper'],
-     ['Una revisión a la vez', 'INVESTIGACIÓN · TIEMPO · COSTO', 'scan']],
-    [['Intercambio automático', 'NAC-DGERCGC26-00000038', 'bank', 'paper'],
-     ['¿Qué datos se reportan?', 'IDENTIDAD · CUENTA · SALDO · INGRESOS', 'paper', 'bank']],
-    [['Reporte anual', 'ANEXO CRS', 'paper', 'bank']],
-    [['Puntual → periódico', 'EL CAMBIO DE MECANISMO', 'scan', 'paper']],
-    [['2024 / 2025', 'ALCANCE TEMPORAL', 'paper'], ['Comprar y vender', 'REGISTROS DE OPERACIONES', 'coin', 'paper']],
+    ['¿Bitcoin en Binance?', 'ECUADOR', 'coin', 'paper'],
+    ['Cambió el reglamento', '4 DE NOVIEMBRE', 'paper', 'coin'],
   ],
-  [[['¿Y en una billetera fría?', 'AUTOCUSTODIA · CONTROL DE CLAVES', 'wallet', 'coin']]],
+  [
+    ['¿Qué cambió?', 'BINANCE', 'coin', 'scan'],
+    ['Antes de la reforma', 'SOLICITUD DE INFORMACIÓN', 'scan', 'paper'],
+    ['Auditorías puntuales', 'REVISIÓN DE CASOS', 'scan'],
+    ['Activos digitales', 'COMPARACIÓN CON CUENTAS BANCARIAS', 'bank', 'coin'],
+    ['Reporte de la plataforma', 'INFORMACIÓN DE ACTIVIDAD', 'report'],
+    ['El cambio real', 'DE SOLICITUD A REPORTE', 'report', 'scan'],
+    ['Alcance temporal', 'ACTIVIDAD ANTERIOR A 2026', 'calendar'],
+    ['Comprar y vender', 'OPERACIONES EN BINANCE', 'coin', 'paper'],
+  ],
+  [
+    ['¿Y en una billetera fría?', 'AUTOCUSTODIA · CONTROL DE CLAVES', 'wallet', 'coin'],
+  ],
 ];
 const colors = ['#ffbb52', '#94f1d7', '#c2baff'];
-const visualBeats = scenes.map((scene) => scene.flat());
 
 const Scene = ({index}: {index: number}) => {
   const frame = useCurrentFrame();
@@ -66,7 +69,7 @@ const Scene = ({index}: {index: number}) => {
       </div>}
       <div style={{position: 'absolute', width: 576, left: extra ? 38 : 170, top: 43,
         transform: 'translateY(' + travel / 2 + 'px) rotate(' + (-10 + bounce * 5) + 'deg) scale(' + bounce + ')',
-        filter: 'drop-shadow(0px 22px 16px #0008)'}}><Sticker kind={art} color={accent}/></div>
+        filter: 'drop-shadow(0px 22px 16px #0008)'}}><Sticker kind={art} color={accent} progress={route}/></div>
       {art === 'scan' && <div style={{position: 'absolute', width: 340, left: extra ? 124 : 254, top: 182 + route * 160,
         height: 4, opacity: Math.sin(route * Math.PI) * .8, background: accent, boxShadow: '0 0 26px ' + accent}}/>}
     </div>

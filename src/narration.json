@@ -1,324 +1,188 @@
 [
   {
     "file": "sv-001-voicestudio-scene-1-audio-first.wav",
-    "duration": 12.84,
+    "duration": 5.78,
     "cuts": [
       0,
-      5.84
+      2.28
     ],
     "captions": [
       {
         "text": "¿Tienes bitcoin en Binance?",
         "start": 0.5,
-        "end": 2.16
+        "end": 2.1
       },
       {
         "text": "Desde el 4 de noviembre, Ecuador",
-        "start": 2.36,
-        "end": 4.46
+        "start": 2.28,
+        "end": 4.58
       },
       {
         "text": "amplió el reglamento.",
-        "start": 4.46,
-        "end": 5.58
-      },
-      {
-        "text": "Si compraste bitcoin y lo dejaste",
-        "start": 5.84,
-        "end": 7.82
-      },
-      {
-        "text": "en Binance, ¿podría el SRI saber",
-        "start": 7.82,
-        "end": 9.9
-      },
-      {
-        "text": "cuánto tienes? ¿Tendrías que hacer algún",
-        "start": 9.9,
-        "end": 12.22
-      },
-      {
-        "text": "trámite?",
-        "start": 12.22,
-        "end": 12.7
+        "start": 4.58,
+        "end": 5.64
       }
     ]
   },
   {
     "file": "sv-001-voicestudio-scene-2-audio-first.wav",
-    "duration": 101.8,
+    "duration": 58.26,
     "cuts": [
       0,
-      10.06,
-      22.78,
-      32.74,
-      49.22,
-      67.2,
-      75.54,
-      86.7,
-      96.3
+      4.48,
+      10.26,
+      15.96,
+      25.76,
+      32.5,
+      43.64,
+      52.68
     ],
     "captions": [
       {
-        "text": "Si solo compraste bitcoin en Binance",
+        "text": "Conviene entender qué cambió con binance,",
         "start": 0.5,
-        "end": 2.7
+        "end": 2.82
       },
       {
-        "text": "y aún lo tienes, esta resolución",
-        "start": 2.7,
-        "end": 4.64
+        "text": "porque no es poca cosa.",
+        "start": 2.82,
+        "end": 4.26
       },
       {
-        "text": "no te pide ningún trámite nuevo.",
-        "start": 4.64,
+        "text": "Antes de la reforma, el SRI",
+        "start": 4.48,
         "end": 6.38
       },
       {
-        "text": "Pero conviene entender qué cambió, porque",
-        "start": 6.62,
-        "end": 9.02
+        "text": "podía pedir tu información a través",
+        "start": 6.38,
+        "end": 8.44
       },
       {
-        "text": "no es poca cosa.",
-        "start": 9.02,
-        "end": 9.86
+        "text": "de un proceso lento y costoso.",
+        "start": 8.44,
+        "end": 10.04
       },
       {
-        "text": "Antes, el SRI podía pedir tu",
-        "start": 10.06,
-        "end": 11.96
+        "text": "Esto implicaba que el SRI auditara",
+        "start": 10.26,
+        "end": 12.48
       },
       {
-        "text": "información, sí, pero solo cuando tenía",
-        "start": 11.96,
-        "end": 14.46
+        "text": "a unos pocos Ecuatorianos y el",
+        "start": 12.48,
+        "end": 14.28
       },
       {
-        "text": "una razón puntual:",
-        "start": 14.46,
-        "end": 15.58
+        "text": "resto continuara invisible.",
+        "start": 14.28,
+        "end": 15.54
       },
       {
-        "text": "un requerimiento de otro organismo de",
-        "start": 15.74,
-        "end": 17.84
+        "text": "La resolución actual cambia todo por",
+        "start": 15.96,
+        "end": 18.12
       },
       {
-        "text": "gobierno, una investigación en curso, a",
-        "start": 17.84,
-        "end": 20.54
+        "text": "completo. Ahora. Tus activos digitales son",
+        "start": 18.12,
+        "end": 21.44
       },
       {
-        "text": "través de un proceso lento y",
-        "start": 20.54,
-        "end": 22.04
+        "text": "monitoreados de forma similar para las",
+        "start": 21.44,
+        "end": 23.72
       },
       {
-        "text": "costoso.",
-        "start": 22.04,
-        "end": 22.75
+        "text": "cuentas bancarias convensionales.",
+        "start": 23.72,
+        "end": 25.56
       },
       {
-        "text": "Con miles de usuarios ecuatorianos en",
-        "start": 22.78,
-        "end": 25.04
+        "text": "Las plataformas como Binance están obligados",
+        "start": 25.76,
+        "end": 28.8
       },
       {
-        "text": "binance, auditar a todos era imposible;",
-        "start": 25.04,
-        "end": 27.38
+        "text": "a reportar toda la información de",
+        "start": 28.8,
+        "end": 30.64
       },
       {
-        "text": "esto implicaba que el SRI auditara",
-        "start": 27.38,
-        "end": 29.84
-      },
-      {
-        "text": "a unos pocos y el resto",
-        "start": 29.84,
-        "end": 31.34
-      },
-      {
-        "text": "continuara invisible.",
-        "start": 31.34,
-        "end": 32.34
-      },
-      {
-        "text": "La resolución actual lo cambia todo",
-        "start": 32.74,
-        "end": 34.82
-      },
-      {
-        "text": "por completo. Ahora los criptoactivos están",
-        "start": 34.82,
-        "end": 37.5
-      },
-      {
-        "text": "en el mismo régimen de reporte",
-        "start": 37.5,
-        "end": 39.4
-      },
-      {
-        "text": "automático que ya existía para las",
-        "start": 39.4,
-        "end": 41.66
-      },
-      {
-        "text": "cuentas bancarias. Ya no investigan para",
-        "start": 41.66,
-        "end": 44.52
-      },
-      {
-        "text": "encontrar: ahora tienen la información y",
-        "start": 44.52,
-        "end": 47.06
-      },
-      {
-        "text": "la comparan contra lo que has",
-        "start": 47.06,
-        "end": 48.48
-      },
-      {
-        "text": "declarado.",
-        "start": 48.48,
-        "end": 49.17
-      },
-      {
-        "text": "Las plataformas como Binance y los",
-        "start": 49.22,
-        "end": 51.26
-      },
-      {
-        "text": "intermediarios cripto quedan obligados a identificar",
-        "start": 51.26,
-        "end": 54.0
-      },
-      {
-        "text": "a sus usuarios con residencia fiscal",
-        "start": 54.0,
-        "end": 56.04
-      },
-      {
-        "text": "en Ecuador y a reportar al",
-        "start": 56.04,
-        "end": 57.56
-      },
-      {
-        "text": "SRI: identidad, RUC o cédula, residencia",
-        "start": 57.56,
-        "end": 60.92
-      },
-      {
-        "text": "fiscal, número de cuenta, tipo de",
-        "start": 60.92,
-        "end": 63.08
-      },
-      {
-        "text": "activo, saldo de cierre de año",
-        "start": 63.08,
-        "end": 65.06
-      },
-      {
-        "text": "e ingresos brutos por categoría.",
-        "start": 65.06,
-        "end": 66.92
-      },
-      {
-        "text": "Ya no es solo \"el SRI",
-        "start": 67.2,
-        "end": 68.78
-      },
-      {
-        "text": "puede pedir información en un control",
-        "start": 68.78,
-        "end": 70.74
-      },
-      {
-        "text": "tributario\". Ahora hay un canal automático",
-        "start": 70.74,
-        "end": 73.46
-      },
-      {
-        "text": "y anual con la información de",
-        "start": 73.46,
-        "end": 74.98
-      },
-      {
-        "text": "todos.",
-        "start": 74.98,
-        "end": 75.45
+        "text": "tu actividad en la plataforma.",
+        "start": 30.64,
+        "end": 32.18
       },
       {
         "text": "Ese es el cambio real:",
-        "start": 75.54,
-        "end": 76.74
+        "start": 32.5,
+        "end": 33.82
       },
       {
         "text": "antes el SRI podía solicitar información",
-        "start": 76.74,
-        "end": 79.86
+        "start": 34.28,
+        "end": 36.84
       },
       {
         "text": "de tus movimientos si tenía motivos",
-        "start": 79.86,
-        "end": 82.08
+        "start": 36.84,
+        "end": 39.14
       },
       {
         "text": "previos para investigarte; ahora se entera",
-        "start": 82.08,
-        "end": 84.78
+        "start": 39.14,
+        "end": 41.74
       },
       {
         "text": "automáticamente sin averiguar.",
-        "start": 84.78,
-        "end": 86.52
+        "start": 41.74,
+        "end": 43.44
       },
       {
         "text": "La buena noticia es que esta",
-        "start": 86.7,
-        "end": 88.38
+        "start": 43.64,
+        "end": 45.58
       },
       {
         "text": "resolución no tiene efecto retroactivo.",
-        "start": 88.38,
-        "end": 90.64
+        "start": 45.58,
+        "end": 47.7
       },
       {
-        "text": "Tu actividad de 2024 y 2025",
-        "start": 90.84,
-        "end": 93.54
+        "text": "Tu actividad antes del 2026 no",
+        "start": 47.7,
+        "end": 50.3
       },
       {
-        "text": "no llega al SRI por esta",
-        "start": 93.54,
-        "end": 95.42
+        "text": "llega al SRI por esta nueva",
+        "start": 50.3,
+        "end": 52.12
       },
       {
-        "text": "nueva vía.",
-        "start": 95.42,
-        "end": 96.11
+        "text": "vía.",
+        "start": 52.12,
+        "end": 52.59
       },
       {
         "text": "Sin embargo, es momento de tomar",
-        "start": 96.3,
-        "end": 98.38
+        "start": 52.68,
+        "end": 54.7
       },
       {
-        "text": "precaciones al momento de comprar y",
-        "start": 98.38,
-        "end": 100.3
+        "text": "precauciones al momento de comprar y",
+        "start": 54.7,
+        "end": 56.76
       },
       {
         "text": "vender bitcoin en binance.",
-        "start": 100.3,
-        "end": 101.64
+        "start": 56.76,
+        "end": 58.1
       }
     ]
   },
   {
     "file": "sv-001-voicestudio-scene-3-audio-first.wav",
-    "duration": 4.91,
+    "duration": 4.94,
     "cuts": [
       0
     ],
@@ -326,17 +190,17 @@
       {
         "text": "¿Y si guardas tu bitcoin en",
         "start": 0.5,
-        "end": 2.14
+        "end": 2.16
       },
       {
         "text": "una billetera fría y tú controlas",
-        "start": 2.14,
-        "end": 4.12
+        "start": 2.16,
+        "end": 4.2
       },
       {
         "text": "las claves?",
-        "start": 4.12,
-        "end": 4.7
+        "start": 4.2,
+        "end": 4.76
       }
     ]
   }
