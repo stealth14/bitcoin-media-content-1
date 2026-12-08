@@ -20,7 +20,7 @@ Run these commands from this project folder:
 
 The launcher stages source into %LOCALAPPDATA%\BitcoinMedia\worktrees\bitcoin-media-content-1 by default. Configure the location in onedrive-sync.json. Run -Action Sync from another terminal to refresh a running Studio session. Use -Action Lint, Build or Render for other commands. Keep generated files and media in the local copy; OneDrive itself does not obey Git ignore rules.
 
-Studio plays the continuous narration track assembled from the selected scene WAVs. Follow [the production workflow](guidelines/workflow.md) to regenerate audio and retime the visuals and captions.
+Studio plays the continuous narration track assembled from the selected scene WAVs. Follow [the Voice Studio narration workflow](guidelines/workflow.md#voice-studio-narration-without-clipped-endings) to regenerate audio with complete sentence endings and retime the visuals and captions.
 
 ## Troubleshooting
 
