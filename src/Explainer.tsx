@@ -1,5 +1,6 @@
 import {AbsoluteFill, Audio, interpolate, Sequence, spring, staticFile, useCurrentFrame} from 'remotion';
 import narration from './narration.json';
+import {ProblemIllustration} from './ProblemIllustration';
 import {Sticker, type Kind} from './Stickers';
 
 const fps = 60;
@@ -12,14 +13,16 @@ const visualBeats: Beat[][] = [
     ['Cambió el reglamento', '4 DE NOVIEMBRE', 'paper', 'coin'],
   ],
   [
-    ['¿Qué cambió?', 'BINANCE', 'coin', 'scan'],
-    ['Antes de la reforma', 'SOLICITUD DE INFORMACIÓN', 'scan', 'paper'],
+    ['¿Qué cambió?', 'BINANCE', 'coin'],
+    ['Antes de la reforma', 'SOLICITUD DE INFORMACIÓN', 'paper'],
     ['Auditorías puntuales', 'REVISIÓN DE CASOS', 'scan'],
-    ['Activos digitales', 'COMPARACIÓN CON CUENTAS BANCARIAS', 'bank', 'coin'],
+    ['Cambió la resolución', 'NUEVO REGLAMENTO', 'paper'],
+    ['Dos tipos de cuentas', 'ACTIVOS DIGITALES Y BANCA', 'bank'],
     ['Reporte de la plataforma', 'INFORMACIÓN DE ACTIVIDAD', 'report'],
-    ['El cambio real', 'DE SOLICITUD A REPORTE', 'report', 'scan'],
-    ['Alcance temporal', 'ACTIVIDAD ANTERIOR A 2026', 'calendar'],
-    ['Comprar y vender', 'OPERACIONES EN BINANCE', 'coin', 'paper'],
+    ['Con motivos previos', 'INVESTIGACIÓN PUNTUAL', 'scan'],
+    ['Reporte automático', 'INFORMACIÓN QUE LLEGA AL SRI', 'report'],
+    ['Alcance temporal', 'EFECTO DE LA RESOLUCIÓN', 'calendar'],
+    ['Actividad en Binance', 'ANTES Y DESPUÉS DE 2026', 'coin'],
   ],
   [
     ['¿Y en una billetera fría?', 'AUTOCUSTODIA · CONTROL DE CLAVES', 'wallet', 'coin'],
@@ -44,6 +47,8 @@ const Scene = ({index}: {index: number}) => {
   const caption = scene.captions.find(({start, end}) => time >= start && time < end)?.text;
 
   const accent = colors[index];
+  const phase = interpolate(local, [0, Math.max(1, beatEnd - cutFrame - 1)], [0, 1],
+    {extrapolateRight: 'clamp'});
   return <AbsoluteFill style={{color: '#fffaf1', fontFamily: 'Arial, sans-serif',
     background: 'radial-gradient(ellipse at 50% 47%, ' + accent + '38 0%, #171a32 40%, #101124 78%)'}}>
     <AbsoluteFill style={{backgroundImage: 'radial-gradient(#b0bfd1 1.4px,transparent 1.4px)', backgroundSize: '38px 38px', opacity: 0.14}}/>
@@ -57,6 +62,7 @@ const Scene = ({index}: {index: number}) => {
         transform: 'translateY(' + Math.max(0, 16 - local * 2) + 'px)'}}>{title}</div>
     </div>
     <div style={{position: 'absolute', top: 580, left: 82, width: 916, height: 680}}>
+      {index === 1 ? <ProblemIllustration beat={part} phase={phase} accent={accent}/> : <>
       <svg viewBox="0 0 916 650" width="916" height="650" style={{position: 'absolute'}}>
         <ellipse cx="458" cy="535" rx="370" ry="88" fill="#0b1021" stroke={accent} strokeOpacity=".26" strokeWidth="2"/>
         <circle cx="458" cy="310" r="260" fill="none" stroke={accent} strokeOpacity=".26" strokeWidth="2" strokeDasharray="5 12"/>
@@ -72,6 +78,7 @@ const Scene = ({index}: {index: number}) => {
         filter: 'drop-shadow(0px 22px 16px #0008)'}}><Sticker kind={art} color={accent} progress={route}/></div>
       {art === 'scan' && <div style={{position: 'absolute', width: 340, left: extra ? 124 : 254, top: 182 + route * 160,
         height: 4, opacity: Math.sin(route * Math.PI) * .8, background: accent, boxShadow: '0 0 26px ' + accent}}/>}
+      </>}
     </div>
     {caption && <div style={{position: 'absolute', top: 1335, left: 100, right: 100, padding: '30px 40px',
       textAlign: 'center', fontSize: 61, lineHeight: 1.1, fontWeight: 800, borderRadius: 30,
@@ -88,6 +95,6 @@ export const Explainer = () => <AbsoluteFill>
   {durations.map((duration, index) =>
     <Sequence key={narration[index].file} from={durations.slice(0, index).reduce((sum, frames) => sum + frames, 0)}
       name={sceneNames[index]} durationInFrames={duration} premountFor={0}><Scene index={index}/></Sequence>)}
-  <Audio name="Voice Studio · Narration" src={staticFile('narration/sv-001-audio-first.wav')}
+  <Audio name="Voice Studio · Narration" src={staticFile('narration/sv-001-audio-first.wav') + '?v=complete-tails'}
     pauseWhenBuffering showInTimeline />
 </AbsoluteFill>;

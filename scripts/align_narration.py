@@ -19,7 +19,8 @@ passages = read_voiceovers(guide)
 beat_phrases = [
     ["", "Desde el 4 de noviembre"],
     ["", "Antes de la reforma", "Esto implicaba", "La resolución actual",
-     "Las plataformas como Binance", "Ese es el cambio real", "La buena noticia", "Sin embargo"],
+     "Ahora tus activos digitales", "Las plataformas como Binance", "Ese es el cambio real",
+     "Ahora se entera automáticamente", "La buena noticia", "Tu actividad antes del 2026"],
     [""],
 ]
 
@@ -59,10 +60,15 @@ for i, heading in enumerate(HEADINGS, 1):
         step = (end - start) / (b - a)
         timing.extend((start + step * j, start + step * (j + 1)) for j in range(b - a))
     assert len(timing) == len(tokens)
-    beat_indices = [0] + [next(j for j, m in enumerate(matches) if m.start() == text.index(phrase))
-                          for phrase in beat_phrases[i - 1][1:]]
-    cuts = [0] + [max(timing[j][0], next((p["end"] for p in pauses if p["afterWord"] == j), 0)) for j in beat_indices[1:]]
-    assert all(a < b for a, b in zip(cuts, cuts[1:] + [duration]))
+    if pauses:
+        beat_indices = [0, *word_breaks]
+        cuts = [0, *(pause["end"] for pause in pauses)]
+    else:
+        beat_indices = [0] + [next(j for j, m in enumerate(matches) if m.start() == text.index(phrase))
+                              for phrase in beat_phrases[i - 1][1:]]
+        cuts = [0] + [timing[j][0] for j in beat_indices[1:]]
+    if not all(a < b for a, b in zip(cuts, cuts[1:] + [duration])):
+        raise ValueError(f"{heading}: visual cues must be in order within the scene.")
     captions = []
     pause_at = {p["afterWord"]: p for p in pauses}
     boundaries = sorted(set(beat_indices) | set(pause_at) | {len(tokens)})
