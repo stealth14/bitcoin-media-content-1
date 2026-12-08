@@ -11,14 +11,14 @@ Original illustrated stickers, punch-ins, headline cuts, and Spanish captions ac
 
 ## THE HOOK
 
-- **Narration duration:** 5.78 seconds, including the lead-in
+- **Narration duration:** 5.827958 seconds, including the lead-in
 - **Voiceover:** ¿Tienes bitcoin en Binance? Desde el 4 de noviembre, Ecuador amplió el reglamento.
 - **Main text:**
 
 
 ## THE PROBLEM
 
-- **Narration duration:** 65.877750 seconds, including the lead-in
+- **Narration duration:** 69.059333 seconds, including the lead-in
 - **Voiceover:** Conviene entender qué cambió con binance, porque no es poca cosa.
 
 [pause: 1200ms] Antes de la reforma, el SRI podía pedir tu información a través de un proceso lento y costoso.
@@ -36,5 +36,5 @@ Original illustrated stickers, punch-ins, headline cuts, and Spanish captions ac
 
 ## THE SOLUTION
 
-- **Narration duration:** 4.94 seconds, including the lead-in
+- **Narration duration:** 5.049042 seconds, including the lead-in
 - **Voiceover:** ¿Y si guardas tu bitcoin en una billetera fría y tú controlas las claves? 
